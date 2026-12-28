@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  base: './', // rutas relativas: funciona en la raíz y en usuario.github.io/repositorio/
+  base: './', // rutas relativas: funciona en cualquier dirección
   plugins: [react(), tailwindcss()],
   resolve: { alias: { '@': path.resolve(import.meta.dirname, './src') } },
 })
